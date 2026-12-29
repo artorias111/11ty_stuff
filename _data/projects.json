@@ -1,0 +1,10 @@
+[
+  { "name": "simple-asm", "link": true, "text": "A simple genome assembly pipeline with PacBio HiFi + Hi-C raw data." },
+  { "name": "FeatureFlow", "link": true, "text": "Genome feature annotations with EarlGrey and Braker4." },
+  { "name": "SameDifference", "link": true, "text": "A pipeline for population genomics from low-coverage WGS, using genotype likelihoods." },
+  { "name": "pg4findr", "link": true, "text": "Search for G-quadruplex motifs in sequencing reads and genome assemblies." },
+  { "name": "<em>k</em>-mend", "link": false, "status": "in progress", "text": "Amend your PacBio <em>k</em>-mer spectra histogram." },
+  { "name": "epiSAE", "link": true, "status": "in progress", "text": "Epistasis prediction of tightly linked loci with genomic language models." },
+  { "name": "fasta2embeddings", "link": true, "text": "Create embeddings out of any fasta/fastq nucleotide sequences. Great for downstream machine learning tasks." },
+  { "name": "hippo-memory-dge", "link": true, "text": "Mouse hippocampal snRNA-seq analysis after spatial object recognition (GEO GSE223066)." }
+]

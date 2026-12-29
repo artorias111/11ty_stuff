@@ -248,4 +248,4 @@ The fixed-motif model scores at chance on varied G4s. It learned that one string
 
 These test sets are only 64 sequences, so treat the numbers as rough.
 
-Next, I'll run my alignment-based tool, `pg4findr` (https://github.com/artorias111/pg4findr), on the same test sets and add it to the table. (Coming soon!)
+Next, I'll run my alignment-based tool, `pg4findr` (https://github.com/artorias111/pg4findr), on the same test sets and add it to the table.

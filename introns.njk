@@ -1,0 +1,21 @@
+---
+layout: default
+title: Introns
+---
+{% from "entries.njk" import entryList %}
+
+<h1>Introns</h1>
+<p>Introns are the parts of a gene that sit between the exons. This is everything that sits between my work. But I'd like this part to not be spliced out. So I wasn't thinking very deep when naming this section.</p>
+
+<h2>Recipes</h2>
+{{ entryList(collections.intronWriting) }}
+
+{% if collections.intronOngoing.length %}
+<h2>Live pages</h2>
+{{ entryList(collections.intronOngoing) }}
+{% endif %}
+
+<h2>Workouts</h2>
+{% include "workouts.njk" %}
+
+<p><a href="https://www.klosekniturbana.com/"><img src="/images/crocheting_sheep.jpg" alt="crocheting_sheep" width="203"></a></p>

@@ -365,6 +365,15 @@ pre code {
 .code-block .copy:focus { opacity: 1; }
 .code-block .copy:hover { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
 
+.workouts { white-space: pre; overflow-x: auto; }
+.workouts .ruler { color: var(--muted); }
+.workouts .current { color: var(--accent); }
+.workouts-key {
+  margin-top: .6rem;
+  color: var(--muted);
+  font-size: .8rem;
+}
+
 .token.comment, .token.prolog, .token.doctype, .token.cdata { color: var(--tok-comment); font-style: italic; }
 .token.punctuation { color: var(--tok-punct); }
 .token.namespace { opacity: .7; }

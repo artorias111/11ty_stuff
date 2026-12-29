@@ -1,0 +1,31 @@
+---
+layout: default
+title: Research
+---
+{% from "entries.njk" import entryList %}
+
+<h1>Research</h1>
+<p>I work on genomics pipelines, ML on HiFi reads, and DNA foundation models.</p>
+
+<h2>Projects</h2>
+<ul class="projects">
+  {%- for p in projects %}
+  <li>
+    {% if p.link %}<a href="https://github.com/artorias111/{{ p.name }}">{{ p.name }}</a>{% else %}<span>{{ p.name | safe }}</span>{% endif %}
+    {%- if p.status %} <span class="label">{{ p.status }}</span>{% endif %}
+    <p>{{ p.text | safe }}</p>
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2>Publications</h2>
+<p>York J. M., <strong>Bhat S.</strong>, Kim J., Cardenas L., Cheng C.-H. C. Chromosomal genome assemblies of Antarctic <em>Notothenia coriiceps</em> and temperate relative <em>Paranotothenia angustata</em>. <em>Scientific Data</em> (2026). <a href="https://doi.org/10.1038/s41597-026-08949-8">doi:10.1038/s41597-026-08949-8</a></p>
+<p><a href="https://scholar.google.com/citations?user=K7FVpjIAAAAJ&amp;hl=en">Google Scholar</a></p>
+
+<h2>Writing</h2>
+{{ entryList(collections.researchWriting) }}
+
+{% if collections.researchOngoing.length %}
+<h2>Live pages</h2>
+{{ entryList(collections.researchOngoing) }}
+{% endif %}

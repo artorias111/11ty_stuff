@@ -4,9 +4,9 @@ title: Model organisms
 tags:
   - biology
 ---
-# Biological discoveries via model oraganism research
+# Biological discoveries via model organism research
 
-I just find it cool that working on simple model organisms have resulted in so many disrupitions in biology/medicine. I'm listing some of my favorite ones here. 
+I just find it cool that working on simple model organisms have resulted in so many disruptions in biology/medicine. I'm listing some of my favorite ones here. 
 
 {% include "organism-tree.svg" %}
 

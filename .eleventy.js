@@ -15,7 +15,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("images");
 
   eleventyConfig.addPassthroughCopy("css");
-  eleventyConfig.addPassthroughCopy("cv.pdf");
+  eleventyConfig.addPassthroughCopy("resume.pdf");
+  eleventyConfig.addPassthroughCopy({ "./resume.pdf": "cv.pdf" });
   eleventyConfig.addPassthroughCopy({
     "node_modules/katex/dist/katex.min.css": "css/katex.min.css",
     "node_modules/katex/dist/fonts/*.woff2": "css/fonts",
@@ -88,6 +89,21 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addCollection("ongoing", (api) =>
     entries(api).filter((item) => item.data.living).sort(byTitle));
+
+  const intronTags = ["food", "music", "gaming", "reading"];
+  const isIntron = (item) => (item.data.tags || []).some((t) => intronTags.includes(t));
+
+  eleventyConfig.addCollection("researchWriting", (api) =>
+    entries(api).filter((item) => !item.data.living && !isIntron(item)).sort(newestFirst));
+
+  eleventyConfig.addCollection("researchOngoing", (api) =>
+    entries(api).filter((item) => item.data.living && !isIntron(item)).sort(byTitle));
+
+  eleventyConfig.addCollection("intronWriting", (api) =>
+    entries(api).filter((item) => !item.data.living && isIntron(item)).sort(newestFirst));
+
+  eleventyConfig.addCollection("intronOngoing", (api) =>
+    entries(api).filter((item) => item.data.living && isIntron(item)).sort(byTitle));
 
   eleventyConfig.addCollection("topics", (api) => {
     const byTag = new Map();

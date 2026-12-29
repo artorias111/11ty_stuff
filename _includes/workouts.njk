@@ -1,0 +1,9 @@
+<pre class="workouts">
+<span class="ruler">    1        10        20        30</span>
+{%- for month in workouts.months %}
+{{ month[0] }} <span{% if loop.last %} class="current"{% endif %}>{{ month[1] }}</span>
+{%- endfor %}
+
+Run to Chicago
+[{{ workouts.bar }}] {{ workouts.km }}/{{ workouts.totalKm }} km</pre>
+<p class="workouts-key">R run · B bike · G gym · S soccer · W swim · N other · - rest</p>

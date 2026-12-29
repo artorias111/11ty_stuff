@@ -22,17 +22,23 @@
   {%- if "katex" in content %}
   <link rel="stylesheet" href="/css/katex.min.css">
   {%- endif %}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&family=Google+Sans+Code:wght@400..600&family=Solway:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/theme.css">
 </head>
 <body>
 
   <header class="masthead">
-    <a class="logo" href="/"><img src="/images/logo.svg" alt="TTAGGC"></a>
+    <a class="logo" href="/" title="Home"><img src="/images/logo.svg" alt="TTAGGC, home"></a>
 
     <nav aria-label="Main">
-      <ul>
-        <li><a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a></li>
-        <li><a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a></li>
+      <ul class="gene">
+        <li class="utr" aria-hidden="true">5′UTR</li>
+        <li class="exon"><a href="/research/"{% if page.url == "/research/" %} aria-current="page"{% endif %}>Research</a></li>
+        <li class="intron"><a href="/introns/"{% if page.url == "/introns/" %} aria-current="page"{% endif %}>Introns</a></li>
+        <li class="exon last"><a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a></li>
+        <li class="utr last" aria-hidden="true">3′UTR</li>
       </ul>
 
       <div class="theme-switch" role="group" aria-label="Colour theme">
@@ -56,6 +62,16 @@
     {%- endif %}
     {{ content | safe }}
   </main>
+
+  <footer class="tail">
+    <p class="polya" aria-hidden="true">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</p>
+    <div class="badges">
+      <a href="/"><img src="/images/badges/ttaggc.svg" alt="TTAGGC" width="88" height="31"></a>
+      <a href="https://www.firefox.com/"><img src="/images/badges/firefox.gif" alt="Get Firefox" width="88" height="31"></a>
+      <a href="https://neovim.io/"><img src="/images/badges/neovim.gif" alt="Made with Neovim" width="88" height="31"></a>
+      <img src="/images/badges/eyes.gif" alt="Best viewed with eyes" width="88" height="31">
+    </div>
+  </footer>
 
   <script>
     (function () {
