@@ -2,7 +2,6 @@
 layout: default
 title: Home
 ---
-{% from "entries.njk" import entryList %}
 
 <h1 class="name">Shriram Bhat</h1>
 <p class="tagline">{{ site.tagline }}</p>
@@ -10,6 +9,3 @@ title: Home
 <p>I build software for genomics. I work on genome assembly, genome annotation and population genomics of non-model organisms, and correction of <em>k</em>-mer spectra with machine learning. Lately I've been working on what information can be directly extracted from genomic language models. Looking for Summer 2027 internships in computational biology and machine learning.</p>
 
 {% include "contact.njk" %}
-
-<h2>Writing</h2>
-{{ entryList(collections.researchWriting.slice(0, 3)) }}
