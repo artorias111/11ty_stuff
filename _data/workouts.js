@@ -1,16 +1,20 @@
-const months = [
-  ["jul", "WRWRWR-WR-RBR-GRGR-BGRGBRG--RRG"],
-  ["aug", "RG--R-BGRBRNGNRRNGR-R-R-R-G--GB"],
-  ["sep", "-GRNBG-RGR-NR-GRR-GBGR-G-RGGR-"],
-  ["oct", "G-GRGRG--GGRGGR-RGRGGRGRGRGGR-R"],
-  ["nov", "-RGBR-RGR-GRGRGRGGR-R-RNR--GG-"],
-  ["dec", "-S-GRG-G-G-RGR-S-GRGGGR"],
-];
-const km = 0;
+const fs = require("fs");
+
 const totalKm = 220;
-
 const barLength = 22;
-const filled = Math.min(barLength, Math.floor((km / totalKm) * barLength));
-const bar = "#".repeat(filled) + "-".repeat(barLength - filled);
+const toMiles = km => Math.round(km * 0.6214);
 
-module.exports = { months, bar, km, totalKm };
+module.exports = () => {
+  const fasta = fs.readFileSync("workouts.fa", "utf8");
+  const months = fasta.split(">").slice(1).map(record => {
+    const [header, seq] = record.trim().split("\n");
+    return { name: header.split(" ")[0], seq };
+  });
+
+  const distances = [...fasta.matchAll(/chicago_km=([\d.]+)/g)];
+  const km = Math.round(Number(distances.at(-1)[1]));
+  const filled = Math.min(barLength, Math.round((km / totalKm) * barLength));
+  const bar = "#".repeat(filled) + "-".repeat(barLength - filled);
+
+  return { months: months.slice(-6), older: months.slice(0, -6), bar, km, totalKm, miles: toMiles(km), totalMiles: toMiles(totalKm) };
+};

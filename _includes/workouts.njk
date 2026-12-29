@@ -1,9 +1,22 @@
 <pre class="workouts">
-<span class="ruler">    1        10        20        30</span>
+<span class="ruler">1        10        20        30</span>
 {%- for month in workouts.months %}
-{{ month[0] }} <span{% if loop.last %} class="current"{% endif %}>{{ month[1] }}</span>
-{%- endfor %}
-
-Run to Chicago
-[{{ workouts.bar }}] {{ workouts.km }}/{{ workouts.totalKm }} km</pre>
-<p class="workouts-key">R run · B bike · G gym · S soccer · W swim · N other · - rest</p>
+<span class="ruler">&gt;{{ month.name }}</span>
+<span{% if loop.last %} class="current"{% endif %}>{{ month.seq }}</span>
+{%- endfor %}</pre>
+<p class="workouts-key">R run · B bike · G gym · S soccer · W swim · N other · - rest · <a href="/workouts.fa">workouts.fa</a></p>
+{% if workouts.older.length %}
+<details class="older">
+<summary>older months</summary>
+<pre class="workouts">
+<span class="ruler">1        10        20        30</span>
+{%- for month in workouts.older %}
+<span class="ruler">&gt;{{ month.name }}</span>
+{{ month.seq }}
+{%- endfor %}</pre>
+</details>
+{% endif %}
+<h3>Run to Chicago</h3>
+<p>I like running, but it sucks in the winter. This is a way to keep me engaged. I plan to run from Champaign to Chicago over winter.</p>
+<pre class="workouts">[{{ workouts.bar }}]
+{{ workouts.miles }}/{{ workouts.totalMiles }} miles ({{ workouts.km }}/{{ workouts.totalKm }} km)</pre>

@@ -17,6 +17,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("resume.pdf");
   eleventyConfig.addPassthroughCopy({ "./resume.pdf": "cv.pdf" });
+  eleventyConfig.addPassthroughCopy("workouts.fa");
+  eleventyConfig.addWatchTarget("./workouts.fa");
   eleventyConfig.addPassthroughCopy({
     "node_modules/katex/dist/katex.min.css": "css/katex.min.css",
     "node_modules/katex/dist/fonts/*.woff2": "css/fonts",
