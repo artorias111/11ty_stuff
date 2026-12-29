@@ -17,6 +17,14 @@
 </details>
 {% endif %}
 <h3>Run to Chicago</h3>
-<p>I like running, but it sucks in the winter. This is a way to keep me engaged. I plan to run from Champaign to Chicago over winter (starting Dec 25, 2026).</p>
-<pre class="workouts">[{{ workouts.bar }}]
-{{ workouts.miles }}/{{ workouts.totalMiles }} miles ({{ workouts.km }}/{{ workouts.totalKm }} km)</pre>
+<p>I like running, but it sucks in the winter. To keep me engaged, I'm running the distance from Champaign to Chicago over winter starting Dec 25.</p>
+<div class="maps">
+<div>
+{% include "illinois.njk" %}
+<p>{{ workouts.chicago.miles }}/{{ workouts.chicago.totalMiles }} miles<br>({{ workouts.chicago.km }}/{{ workouts.chicago.totalKm }} km)</p>
+</div>
+<div>
+{% include "westcoast.njk" %}
+<p>{{ workouts.coast.miles }}/{{ workouts.coast.totalMiles }} miles<br>({{ workouts.coast.km }}/{{ workouts.coast.totalKm }} km) run in grad school, since my first couch to 5k run on Dec 25, 2025</p>
+</div>
+</div>
