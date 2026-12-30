@@ -21,7 +21,7 @@ With $\epsilon_{\text{raw}} \approx 0.12$ and $m = 10$, we land near $4 \times 1
 
 Overlaps are found with minimizers ([this introductory tutorial](https://homolog.us/blogs/bioinfo/2017/10/25/intro-minimizer/) helped me a lot back when I was starting with them). The default is $k=51$, which is enormous by assembler standards (miniasm uses $15–19$, for context). But it's picked because HiFi reads are really accurate. 
 
-Candidate pairs then get **base-level** alignment. Most assemblers align sketches of reads to each other, but hifiasm needs real mismatch positions later, so it cannot throw the bases away. It's essentially to characterize heterozygous regions when phasing. 
+Candidate pairs then get **base-level** alignment. Most assemblers align sketches of reads to each other, but hifiasm needs real mismatch positions later, so it cannot throw the bases away.
 
 ## Correcting errors without erasing the heterozygosity
 

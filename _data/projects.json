@@ -1,10 +1,10 @@
 [
   { "name": "simple-asm", "link": true, "tech": "Nextflow", "text": "A simple genome assembly pipeline with PacBio HiFi + Hi-C raw data." },
+  { "name": "hippo-memory-dge", "link": true, "tech": "Python, Scanpy", "text": "Mouse hippocampal snRNA-seq analysis after spatial object recognition (GEO GSE223066)." },
   { "name": "FeatureFlow", "link": true, "tech": "Nextflow", "text": "Genome feature annotations with EarlGrey and Braker4." },
   { "name": "SameDifference", "link": true, "tech": "Nextflow", "text": "A pipeline for population genomics from low-coverage WGS, using genotype likelihoods." },
   { "name": "pg4findr", "link": true, "tech": "Rust", "text": "Search for G-quadruplex motifs in sequencing reads and genome assemblies." },
   { "name": "<em>k</em>-mend", "link": false, "status": "in progress", "text": "Amend your PacBio <em>k</em>-mer spectra histogram." },
   { "name": "epiSAE", "link": true, "tech": "PyTorch", "status": "in progress", "text": "Epistasis prediction of tightly linked loci with genomic language models." },
-  { "name": "fasta2embeddings", "link": true, "tech": "Nextflow, Evo 2", "text": "Create embeddings out of any fasta/fastq nucleotide sequences. Great for downstream machine learning tasks." },
-  { "name": "hippo-memory-dge", "link": true, "tech": "Python, Scanpy", "text": "Mouse hippocampal snRNA-seq analysis after spatial object recognition (GEO GSE223066)." }
+  { "name": "fasta2embeddings", "link": true, "tech": "Nextflow, Evo 2", "text": "Create embeddings out of any fasta/fastq nucleotide sequences. Great for downstream machine learning tasks." }
 ]
